@@ -1,0 +1,364 @@
+# Resume Intelligence Engine - .gitignore
+# ===========================================
+
+# Python
+# ------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# poetry
+poetry.lock
+
+# pdm
+.pdm.toml
+
+# PEP 582
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# IDEs and Editors
+# ----------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Project Specific
+# ----------------
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+resume_intelligence.db
+
+# ChromaDB vector database
+chroma_db/
+chromadb/
+.chromadb/
+
+# Logs
+logs/
+*.log
+*.log.*
+app.log
+
+# Uploaded files and temporary directories
+uploads/
+temp/
+tmp/
+.tmp/
+
+# Model files and caches
+models/
+.models/
+huggingface_cache/
+transformers_cache/
+
+# API Keys and Secrets
+.env.local
+.env.development
+.env.test
+.env.production
+secrets.json
+config.json
+api_keys.txt
+
+# PDF and document uploads
+*.pdf
+*.doc
+*.docx
+resumes/
+documents/
+
+# FastAPI specific
+.fastapi/
+
+# Streamlit specific
+.streamlit/
+
+# Machine Learning
+# ----------------
+# Model artifacts
+*.pkl
+*.joblib
+*.h5
+*.hdf5
+*.onnx
+*.pt
+*.pth
+
+# Data files
+data/
+datasets/
+*.csv
+*.json
+*.parquet
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# OS generated files
+# ------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Archive files
+# -------------
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# Node.js (if any frontend assets)
+# --------------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Production builds
+dist/
+build/
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# nyc test coverage
+.nyc_output
+
+# Dependency directories
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env
+
+# parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+# next.js build output
+.next
+
+# nuxt.js build output
+.nuxt
+
+# vuepress build output
+.vuepress/dist
+
+# Serverless directories
+.serverless
+
+# FuseBox cache
+.fusebox/
+
+# DynamoDB Local files
+.dynamodb/
+
+# Custom Project Exclusions
+# --------------------------
+# Sample data (if you want to exclude from repo)
+# Uncomment the lines below if you don't want sample data in version control
+# Theme\ 2\ -\ Sample\ Data/
+# sample_*.pdf
+# resume\ -\ *.pdf
+# Resume\ -\ *.pdf
+# RESUME\ -\ *.pdf
+
+# Test results
+test_results/
+test_output/
+
+# Documentation builds
+docs/_build/
+
+# Temporary build files
+*.tmp
+*.temp
+
+# Editor backup files
+*~
+*.orig
+
+# PyCharm
+.idea/
+
+# Visual Studio Code
+.vscode/settings.json
+.vscode/tasks.json
+.vscode/launch.json
+.vscode/extensions.json
+
+# Local configuration overrides
+local_config.py
+local_settings.py
+
+# Performance profiling
+*.prof
+
+# Memory profiling
+*.mprof
+
+# Benchmark results
+benchmark_results/
+
+# Cache directories
+.cache/
+cache/
+
+# Temporary API test files
+api_test_*.py
+test_api_*.py
+
+# Local database backups
+*.sql.bak
+backup_*.sql
+
+# SSL certificates (if any)
+*.crt
+*.key
+*.pem
+
+# Docker
+Dockerfile.local
+docker-compose.override.yml
+
+# Kubernetes
+k8s-local/
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Ignore specific large files or directories that shouldn't be in git
+large_files/
+*.large
+
+# End of .gitignore
